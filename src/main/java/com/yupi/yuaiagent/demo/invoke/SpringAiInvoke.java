@@ -10,7 +10,7 @@ import org.springframework.stereotype.Component;
 /**
  * Spring AI方式调用
  */
-@Component
+//@Component
 public class SpringAiInvoke implements CommandLineRunner {
     //springai 通过名称优先引入，名称没有才类型
     @Resource

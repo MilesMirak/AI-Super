@@ -14,11 +14,19 @@ spring:
         dimensions: 1536
         distance-type: COSINE_DISTANCE
         max-document-batch-size: 10000
+#    mcp:
+#      client:
+#        sse:
+#          connection:
+#            server1:
+#              url: http://locallhost:8127
+#        stdio:
+#          servers-configuration: classpath:mcp-servers.json
 server:
   port: 8123
   servlet:
     context-path: /api
-# springdoc-openapi  ??????
+# springdoc-openapi
 springdoc:
   swagger-ui:
     path: /swagger-ui.html
@@ -30,7 +38,7 @@ springdoc:
     - group: 'default'
       paths-to-match: '/**'
       packages-to-scan: com.yupi.yuaiagent.controller
-# knife4j???????????????
+# knife4j
 knife4j:
   enable: true
   setting:
